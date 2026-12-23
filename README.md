@@ -20,7 +20,8 @@ Tech Stack: Python, pandas, matplotlib, seaborn, Jupyter Notebook
 
 ### Dataset Description
 * Dataset: Retail Sales Dataset
-* Source: Kaggle – Retail Sales Dataset
+* Source: [Kaggle – Retail Sales Dataset](https://www.kaggle.com/datasets/mohammadtalib786/retail-sales-dataset)
+* **Dataset Licence:** CC0 – Public Domain. The dataset is publicly available on Kaggle and is released under a CC0 licence.
 * The dataset contains retail transaction information, including:
 
 | Column | Description |
