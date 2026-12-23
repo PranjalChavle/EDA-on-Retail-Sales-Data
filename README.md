@@ -96,7 +96,7 @@ Tech Stack: Python, pandas, matplotlib, seaborn, Jupyter Notebook
 * Investigate high-value transactions to understand purchasing patterns and potential opportunities.
 
 ### Project Deliverables
-* Jupyter Notebook containing Python code and analysis.
+* [Jupyter Notebook containing Python code and analysis.](https://github.com/PranjalChavle/EDA-on-Retail-Sales-Data/blob/main/%20EDA%20on%20Retail%20Sales%20Data.ipynb)
 * Data visualisations and statistical outputs.
 * Markdown explanations and business recommendations.
 
