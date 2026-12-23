@@ -23,25 +23,17 @@ Tech Stack: Python, pandas, matplotlib, seaborn, Jupyter Notebook
 * Source: Kaggle – Retail Sales Dataset
 * The dataset contains retail transaction information, including:
 
-Column                                             Description
-
-Transaction ID                                     Unique transaction identifier
-
-Date                                               Date of the transaction
-
-Customer ID                                        Customer identifier
-
-Gender                                             Customer gender
-
-Age                                                Customer age
-
-Product Category                                   Category of purchased product
-
-Quantity                                           Number of units purchased
-
-Price per Unit                                     Price of each unit
-
-Total Amount                                       Total transaction value
+| Column | Description |
+|---|---|
+| Transaction ID | Unique transaction identifier |
+| Date | Date of the transaction |
+| Customer ID | Customer identifier |
+| Gender | Customer gender |
+| Age | Customer age |
+| Product Category | Category of purchased product |
+| Quantity | Number of units purchased |
+| Price per Unit | Price of each unit |
+| Total Amount | Total transaction value |
 
 ### Technologies and Libraries Used
 * Python – Programming language
